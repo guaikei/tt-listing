@@ -6,6 +6,11 @@ name: tt-listing
 description: "TikTok列表数据只读技能：关键词搜视频、博主作品、视频评论，输出 JSON，不登录不发布。触发词：TikTok、tiktok、抖音国际版、TikTok搜索、TikTok评论、TikTok博主。用户要查 TikTok 视频、评论、爆款选题、竞品监控、KOL 筛选或评论舆情时使用；抖音、小红书、快手、B站、微博、公众号不要用本技能。"
 license: MIT
 version: 1.1.4
+display_name: "TikTok列表数据｜作品列表·评论列表·搜索列表·按需取回"
+display_name_en: "TikTok Listing"
+description_zh: "TikTok列表数据只读技能（公开数据、无需登录）：关键词搜索按 --keyword 返回视频列表，含标题、发布时间、点赞、评论、收藏与 author_id、author_nickname、author_follower_count；博主作品命令按 @用户名 或 sec_uid 取回作品列表；评论命令按视频链接取回评论列表（user_nickname、user_sec_uid 等评论者字段）。支持相关度与最多点赞排序及时间窗筛选，搜索没有「最新发布」排序，作品列表不含单独博主信息对象，粉丝数来自搜索结果。输出多语言结构化 JSON，便于整理搜索列表、作品列表与评论列表，可做爆款选题、竞品监控、KOL 筛选与评论舆情分析，按需取回、不自动更新。需配置 GUAIKEI_API_TOKEN，不登录、不发布、不互动，仅公开数据。按量 Token 单次最多 10000 条；包月搜索与作品不超过 30、评论不超过 40，超限返回 PLAN_LIMIT（退出码 1，勿同参重试）。触发词：TikTok列表数据、TikTok作品列表、TikTok评论列表、tiktok list data。"
+description_en: "Read-only TikTok list data skill (public data, no login): keyword search by --keyword returns video lists with caption, publish time, likes, comments, favorites and author_id, author_nickname, author_follower_count; creator posts by username or sec_uid returns post lists; comments by video URL returns comment lists with commenter fields such as user_nickname and user_sec_uid. Supports relevance and top-likes sorting plus time-window filters; search has no latest-publish sort, the post list has no separate author-info object, and follower counts come from search results. Outputs structured JSON for search, post and comment lists, fetched on demand with no auto-refresh. Requires GUAIKEI_API_TOKEN; no login, posting or interaction, public data only. Metered token up to 10,000 rows per call; monthly caps 30 searches/posts and 40 comments - exceeding them returns PLAN_LIMIT (exit code 1, do not retry with the same arguments)."
+author: "新郑市怪奇信息技术工作室"
 metadata:
   openclaw:
     primaryEnv: GUAIKEI_API_TOKEN
